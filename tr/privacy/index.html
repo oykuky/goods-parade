@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goods Parade · Gizlilik Politikası</title><meta name="description" content="Goods Parade hangi verileri toplar, neden toplar ve nasıl kapatılır."><meta name="theme-color" content="#E4572E">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="en" href="../../privacy/">
+<style>
+@font-face{font-family:"Titan One";src:url(../../assets/TitanOne-Regular.ttf);font-display:swap}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../assets/Poppins-SemiBold.ttf);font-display:swap}
+@font-face{font-family:Poppins;font-weight:700;src:url(../../assets/Poppins-Bold.ttf);font-display:swap}
+:root{--ink:#1F2A44;--ink-soft:#4A556E;--gilt:#F2C14E;--cream:#FFF6E3;--tomato:#E4572E;--good:#2E9E42;--good-d:#1E7A30;--wood:#B5651A;--wood-l:#E9A557;--teal:#16B9B2;--teal-d:#0C8F96}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--teal-d);-webkit-text-size-adjust:100%}
+::selection{background:var(--gilt);color:var(--ink)}
+a{color:#A8340F;text-underline-offset:3px;text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.sky{position:relative;overflow:hidden;background:
+  repeating-conic-gradient(from -4.5deg at 50% 420px,rgba(255,255,255,.10) 0 9deg,transparent 9deg 18deg),
+  radial-gradient(circle at 50% 420px,#A5F0D2 0,#3DD3C0 34%,var(--teal) 62%,var(--teal-d) 100%)}
+.awning{height:74px;background:repeating-linear-gradient(90deg,var(--tomato) 0 64px,var(--cream) 64px 128px);
+  -webkit-mask:linear-gradient(#000 0 0) top/100% 42px no-repeat,radial-gradient(circle at 32px 0,#000 31.5px,transparent 32px) 0 42px/64px 32px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% 42px no-repeat,radial-gradient(circle at 32px 0,#000 31.5px,transparent 32px) 0 42px/64px 32px repeat-x;
+  filter:drop-shadow(0 8px 8px rgba(20,30,50,.35))}
+.awnwrap{filter:drop-shadow(0 8px 8px rgba(20,30,50,.3))}
+nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:6px 16px 0}
+nav a{font:700 15px/1 Poppins,system-ui,sans-serif;color:var(--cream);text-decoration:none;background:var(--ink);border:2px solid var(--gilt);border-radius:999px;padding:11px 18px;box-shadow:0 4px 0 #111a2e,0 8px 12px rgba(10,20,40,.3)}
+nav a[aria-current]{background:var(--gilt);color:var(--ink);border-color:var(--ink)}
+nav a:hover{transform:translateY(-1px)}
+nav a:active{transform:translateY(3px);box-shadow:0 1px 0 #111a2e}
+.hero{max-width:760px;margin:0 auto;padding:26px 16px 0;text-align:center}
+.logo{font-family:"Titan One",system-ui,sans-serif;font-weight:400;line-height:.88;margin:0;transform:rotate(-3deg);letter-spacing:.01em;font-size:clamp(54px,15vw,104px)}
+.logo span{display:block;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;text-shadow:0 7px 0 #7A2E10,0 12px 14px rgba(10,20,40,.45)}
+.logo .a{color:#FFF3C4}.logo .b{color:#FFB534;margin-left:.5em}
+.logo.small{font-size:clamp(38px,10vw,64px)}
+.tag{display:inline-block;margin:22px 0 0;font:600 16px/1.3 Poppins,system-ui,sans-serif;color:var(--cream);background:var(--ink);border:2px solid var(--gilt);border-radius:999px;padding:8px 20px}
+.keeper{display:block;width:min(300px,62vw);height:auto;margin:10px auto -6px;filter:drop-shadow(0 14px 12px rgba(10,40,50,.35))}
+main{max-width:760px;margin:0 auto;padding:0 16px 40px}
+.panel{background:var(--cream);border:6px solid var(--wood);border-radius:28px;box-shadow:inset 0 0 0 3px var(--wood-l),0 10px 0 #7d4310,0 22px 30px rgba(10,30,40,.4);padding:clamp(22px,5vw,40px)}
+.panel>*{max-width:68ch}
+h2{font:400 clamp(24px,6vw,30px)/1.15 "Titan One",system-ui,sans-serif;margin:38px 0 8px;text-wrap:balance}
+h2:first-child{margin-top:0}
+h3{font:700 18px/1.3 Poppins,system-ui,sans-serif;margin:22px 0 4px}
+p{margin:0 0 12px}
+small,.meta{font:600 14px/1.4 Poppins,system-ui,sans-serif;color:var(--ink-soft)}
+ul{margin:0 0 12px;padding-left:22px}li{margin:6px 0}li::marker{color:var(--tomato)}
+.go{display:inline-flex;align-items:center;gap:10px;font:400 22px/1 "Titan One",system-ui,sans-serif;color:#fff;text-decoration:none;background:linear-gradient(#58D36A,var(--good));border:3px solid var(--gilt);border-radius:999px;padding:16px 28px;margin:8px 0 6px;box-shadow:0 6px 0 var(--good-d),0 12px 16px rgba(20,80,30,.3);text-shadow:0 2px 0 var(--good-d)}
+.go:hover{filter:brightness(1.06)}.go:active{transform:translateY(5px);box-shadow:0 1px 0 var(--good-d)}
+.go svg{width:22px;height:22px}
+details{border:2px solid #E7CFA0;border-radius:16px;background:#FFFBF1;margin:10px 0;padding:0 16px}
+summary{font:700 17px/1.35 Poppins,system-ui,sans-serif;cursor:pointer;padding:14px 26px 14px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:2px;top:50%;width:10px;height:10px;border-right:3px solid var(--tomato);border-bottom:3px solid var(--tomato);transform:translateY(-70%) rotate(45deg);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+details p:last-child{padding-bottom:6px}
+.shelf{display:flex;justify-content:center;gap:clamp(6px,3vw,22px);margin:30px 0 0;padding:0 8px;border-bottom:16px solid var(--wood-l);box-shadow:0 6px 0 #7d4310;border-radius:0 0 8px 8px}
+.shelf img{width:clamp(56px,17vw,96px);height:auto;margin-bottom:-4px;filter:drop-shadow(0 6px 4px rgba(60,30,5,.3))}
+table{border-collapse:collapse;width:100%;margin:6px 0 14px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:2px solid #EBD8B0}
+th{font:700 14px/1.3 Poppins,system-ui,sans-serif;color:var(--ink-soft)}
+.scroll{overflow-x:auto}
+@media (max-width:600px){tr:first-child{display:none}tr{display:block;padding:12px 0;border-bottom:2px solid #EBD8B0}td{display:block;border:0;padding:1px 0}td:first-child{font:700 17px/1.4 Poppins,system-ui,sans-serif}td:last-child{font:600 14px/1.5 Poppins,system-ui,sans-serif;color:var(--ink-soft)}}
+footer{max-width:760px;margin:0 auto;padding:6px 16px 44px;text-align:center;font:600 14px/1.6 Poppins,system-ui,sans-serif;color:#D8F4EE}
+footer a{color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body><div class="sky"><div class="awnwrap"><div class="awning"></div></div>
+<nav aria-label="Sayfalar"><a href="../../tr/">Destek</a><a href="../../tr/privacy/" aria-current="page">Gizlilik</a><a href="../../privacy/" lang="en">English</a></nav>
+<header class="hero"><p class="logo small" aria-hidden="true"><span class="a">Goods</span><span class="b">Parade</span></p><div style="height:28px"></div></header>
+<main><div class="panel">
+<h1 style="font:400 clamp(28px,7vw,38px)/1.1 'Titan One',system-ui,sans-serif;margin:0 0 6px">Gizlilik Politikası</h1>
+<p class="meta">Goods Parade: Sorting Games · son güncelleme 2 Aralık 2026</p>
+<h2>Kısaca</h2>
+<p>Goods Parade'de hesap yoktur; adın, e-postan, kişilerin, fotoğrafların ya da konumun hiçbir zaman istenmez. Oyunu düzeltmek ve dengelemek için anonim oyun istatistikleri ve çökme raporları toplanır; bunu Ayarlar'dan kapatabilirsin.</p>
+<h2>Toplanan veriler</h2>
+<div class="scroll"><table>
+<tr><th>Ne</th><th>Ayrıntı</th><th>Hizmet</th></tr>
+<tr><td>Oyun olayları</td><td>Başlanan ve biten bölüm, yıldızlar, kullanılan yardımcılar, oyun modu, uygulama sürümü, cihaz modeli, dil ve ülke</td><td>Google Firebase Analytics</td></tr>
+<tr><td>Çökme ve hata raporları</td><td>Neyin ters gittiği, hangi cihaz modelinde ve iOS sürümünde olduğu</td><td>Google Firebase Crashlytics</td></tr>
+<tr><td>Uzaktan ayarlar</td><td>Oyun, yardımcı fiyatı gibi birkaç sayıyı indirir. Bunları iletmek için gerekenden fazlası gönderilmez</td><td>Google Firebase Remote Config</td></tr>
+</table></div>
+<p>Reklam kimliği (IDFA) toplanmaz. Kayıtlı ilerlemen, altınların ve ayarların cihazında kalır.</p>
+<h2>Ne için kullanılır</h2>
+<p>Yalnızca bölümlerin nasıl oynandığını anlamak, çökmeleri gidermek ve zorluğu ayarlamak için. Veriler satılmaz, reklam amacıyla paylaşılmaz ve seni başka uygulama ya da sitelerde izlemek için kullanılmaz.</p>
+<h2>Verileri kim işler</h2>
+<p>Bu verileri bizim adımıza Google, Firebase üzerinden işler. Google'ın bunları nasıl ele aldığını ve ne kadar sakladığını <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik sayfasında</a> görebilirsin.</p>
+<h2>Reklam ve satın alma</h2>
+<p>Bu sürümde reklam ve gerçek parayla satın alma yoktur. İleride eklenirse önce bu sayfa ve App Store gizlilik bilgileri güncellenir.</p>
+<h2>Seçeneklerin</h2>
+<ul><li>Ayarlar'ı (ana ekrandaki çark düğmesi) açıp "Veri paylaşımı"nı kapatırsan analiz ve çökme raporları durur.</li><li>Uygulamayı silmek cihazdaki ilerlemeni siler.</li><li>Hakkında ne tuttuğumuzu sormak ya da silinmesini istemek için bize yazabilirsin. İstatistikler anonim olduğundan hangi kayıtların sana ait olduğunu ayırt edemeyebiliriz.</li></ul>
+<h2>Çocuklar</h2>
+<p>Oyun her yaşa uygundur. Çocuklardan bilerek kişisel bilgi toplamaz; sohbet, sosyal ağ bağlantısı ya da kullanıcı içeriği barındırmaz.</p>
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni hâli yeni tarihle bu sayfada yayımlanır.</p>
+<h2>Bize ulaş</h2>
+<p>Ponpon Games · <a href="mailto:hello.manifiora@gmail.com">hello.manifiora@gmail.com</a></p>
+</div></main>
+<footer>© 2026 Ponpon Games · <a href="../../tr/">Destek</a> · <a href="../../tr/privacy/">Gizlilik</a></footer></div>
+</body></html>
